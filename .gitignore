@@ -11,3 +11,5 @@ runs/
 *.mp3
 *.wav
 .ipynb_checkpoints/
+demo_output/
+!demo/*.wav
