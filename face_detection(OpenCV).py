@@ -10,7 +10,11 @@ import os
 # xml은 opencv 깃허브에서 다운 받을 수 있다.
 # https://github.com/opencv/opencv/tree/master/data/haarcascades
 
-faceCascade = cv2.CascadeClassifier("pretrained/haarcascade_frontalface_default.xml")
+cascade_path = "pretrained/haarcascade_frontalface_default.xml"
+if not os.path.exists(cascade_path):
+    # 직접 받아 두지 않았으면 opencv-python에 함께 들어 있는 같은 파일을 쓴다.
+    cascade_path = cv2.data.haarcascades + "haarcascade_frontalface_default.xml"
+faceCascade = cv2.CascadeClassifier(cascade_path)
 video_capture = cv2.VideoCapture(0)
 
 while True:
