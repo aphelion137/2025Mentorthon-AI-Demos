@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# 모델 체크포인트
+pretrained/
+
+# 실행하면서 생기는 것
+__pycache__/
+.venv/
+runs/
+*.mp3
+*.wav
+.ipynb_checkpoints/
