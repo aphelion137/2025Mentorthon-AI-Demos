@@ -8,9 +8,13 @@
 
 카메라와 API 키 없이 위 명령 하나로 음성 합성, 음성 인식, 탐지 데모 7개의 결과가 웹 페이지로 열립니다.
 
-| 데모 결과 화면(데모 자료) | 행사에서 쓴 AI 기술 교안 |
+<img src="docs/images/demo-result-page.png" alt="데모 결과 페이지: TTS 재생 단추와 STT 인식 결과" width="480">
+
+행사에서 쓴 AI 기술 교안:
+
+| 음성 합성 | 얼굴 탐지 |
 |---|---|
-| ![데모 결과 페이지: TTS 재생 단추와 STT 인식 결과](docs/images/demo-result-page.png) | ![TTS 기본 코드 슬라이드](docs/images/lecture-tts-code.png) ![얼굴 탐지 설명 슬라이드](docs/images/lecture-face-detection-concept.png) |
+| ![TTS 기본 코드 슬라이드](docs/images/lecture-tts-code.png) | ![얼굴 탐지 설명 슬라이드](docs/images/lecture-face-detection-concept.png) |
 
 ---
 
@@ -51,7 +55,7 @@ flowchart LR
 ├── text-to-image.ipynb          # 이미지 생성 (Colab)
 ├── demo.sh, demo/               # 카메라 없이 보는 데모 모드
 ├── docs/                        # 트러블슈팅, 화면
-└── 검토필요/                    # 지우지 않고 옮겨 둔 파일
+└── 검토필요/                # 지우지 않고 옮겨 둔 파일
 ```
 
 ## 쓴 기술과 고른 까닭
