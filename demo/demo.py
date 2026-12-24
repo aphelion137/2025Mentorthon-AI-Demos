@@ -104,7 +104,7 @@ DEMOS = [
     ("한글 STT", "stt(kr).py", stt),
     ("영어 STT", "stt(en).py", stt),
     ("얼굴 탐지 (OpenCV)", "face_detection(OpenCV).py",
-     lambda s: vision(s, "zidane.jpg", "face_opencv.jpg", lambda g, o: f"얼굴로 표시한 곳 {len(g['faces'])}개")),
+     lambda s: vision(s, "zidane.jpg", "face_opencv.jpg", lambda g, o: f"얼굴로 표시한 곳 {len(g['faces'])}개 (정면 얼굴용이라 놓치거나 잘못 잡기도 합니다)")),
     ("사람 탐지 (YOLO)", "face_detection(YOLO).py",
      lambda s: vision(s, "bus.jpg", "person_yolo.jpg", lambda g, o: f"사람 {len(g['results'][0].boxes)}명")),
     ("객체 탐지 (YOLO)", "object_detection(YOLO).py",
