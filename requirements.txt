@@ -23,7 +23,8 @@ packaging==25.0
 pandas==2.2.3
 pillow==11.2.1
 playsound==1.2.2
-pyobjc-framework-Cocoa>=11; sys_platform == "darwin"
+pyobjc-core==12.1; sys_platform == "darwin"
+pyobjc-framework-Cocoa==12.1; sys_platform == "darwin"
 psutil==7.0.0
 py-cpuinfo==9.0.0
 pyparsing==3.2.3
