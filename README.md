@@ -85,11 +85,11 @@ flowchart LR
 ### 데모 모드
 
 ```bash
-git clone https://github.com/aphelion137/2025Mentorthon-AI-Demos.git
+git clone https://github.com/aphelion137/mentorthon-demos-2025.git
 ```
 
 ```bash
-cd 2025Mentorthon-AI-Demos && ./demo.sh
+cd mentorthon-demos-2025 && ./demo.sh
 ```
 
 처음에는 `.venv`를 만들고 패키지를 설치하느라 몇 분 걸립니다. 터미널에 `[완료]`가 7줄 나오고 `demo_output/index.html`이 열리면 된 것입니다.
@@ -130,7 +130,7 @@ STT는 폴더에 `hello_ko.wav`(한글)나 `test.wav`(영어)를 직접 넣어�
 cp demo/sample_ko.wav hello_ko.wav && python "stt(kr).py"
 ```
 
-YOLO 예제는 처음 실행할 때 `yolov8n.pt`(약 6MB)를 `pretrained/`에 받습니다. 이미지 생성은 [Colab에서 열어](https://colab.research.google.com/github/aphelion137/2025Mentorthon-AI-Demos/blob/main/text-to-image.ipynb) 런타임 유형을 GPU로 바꾼 뒤 실행합니다. 모델 약 7GB를 받습니다.
+YOLO 예제는 처음 실행할 때 `yolov8n.pt`(약 6MB)를 `pretrained/`에 받습니다. 이미지 생성은 [Colab에서 열어](https://colab.research.google.com/github/aphelion137/mentorthon-demos-2025/blob/main/text-to-image.ipynb) 런타임 유형을 GPU로 바꾼 뒤 실행합니다. 모델 약 7GB를 받습니다.
 
 ![Colab에서 GPU 런타임을 고르는 화면](docs/images/lecture-colab-gpu-setting.png)
 
@@ -138,7 +138,6 @@ YOLO 예제는 처음 실행할 때 `yolov8n.pt`(약 6MB)를 `pretrained/`에 �
 
 | 증상 | 해결 |
 |---|---|
-| `demo.sh`가 없음 | `git switch cleanup/2026-12` |
 | `Python 3.10~3.13이 필요합니다` | 해당 버전을 설치하고 다시 실행 |
 | TTS · STT만 `[실패]` | 인터넷 연결 확인 |
 | 웹캠 예제가 바로 오류로 끝남 | 터미널에 카메라 권한 허용 (macOS: 개인정보 보호 및 보안 → 카메라) |

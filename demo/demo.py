@@ -126,7 +126,7 @@ code{font-size:.9em}
 <p class="note"><b>데모 자료</b>입니다. 웹캠 대신 ultralytics에 든 예시 사진을, 음성 인식에는 저장소의 합성 음성을 넣었습니다.</p>
 BODY
 <section><h2>텍스트 → 이미지</h2><p>GPU가 필요해 여기서는 실행하지 않습니다.
-<a href="https://colab.research.google.com/github/aphelion137/2025Mentorthon-AI-Demos/blob/main/text-to-image.ipynb">Colab에서 열기</a></p></section>
+<a href="https://colab.research.google.com/github/aphelion137/mentorthon-demos-2025/blob/main/text-to-image.ipynb">Colab에서 열기</a></p></section>
 </body></html>
 """
 

@@ -18,7 +18,7 @@
 
 **결과** Python 3.12와 3.13의 빈 환경에서 설치에 성공했습니다. 3.10 · 3.11은 설치 가능 여부만 계산해 확인했습니다.
 
-근거: [5e8c7e8](https://github.com/aphelion137/2025Mentorthon-AI-Demos/commit/5e8c7e8), [0815439](https://github.com/aphelion137/2025Mentorthon-AI-Demos/commit/0815439), [cfaa640](https://github.com/aphelion137/2025Mentorthon-AI-Demos/commit/cfaa640)
+근거: [5e8c7e8](https://github.com/aphelion137/mentorthon-demos-2025/commit/5e8c7e8), [0815439](https://github.com/aphelion137/mentorthon-demos-2025/commit/0815439), [cfaa640](https://github.com/aphelion137/mentorthon-demos-2025/commit/cfaa640)
 
 ## 2. 한글 TTS가 한국어로 읽지 않음
 
@@ -30,7 +30,7 @@
 
 **결과** 같은 음성 인식에서 `안녕 만나서 반가워`가 그대로 나왔습니다. 파일이 만들어졌다는 것만으로는 잡히지 않는 문제라, 만든 음성을 STT에 되넣어 확인했습니다.
 
-근거: [7d4df38](https://github.com/aphelion137/2025Mentorthon-AI-Demos/commit/7d4df38)
+근거: [7d4df38](https://github.com/aphelion137/mentorthon-demos-2025/commit/7d4df38)
 
 ## 3. OpenCV 얼굴 탐지가 첫 프레임에서 죽음
 
@@ -42,7 +42,7 @@
 
 **결과** 따로 내려받지 않아도 실행됩니다.
 
-근거: [17f9c2a](https://github.com/aphelion137/2025Mentorthon-AI-Demos/commit/17f9c2a)
+근거: [17f9c2a](https://github.com/aphelion137/mentorthon-demos-2025/commit/17f9c2a)
 
 ## 4. 객체 탐지의 신뢰도가 0으로만 찍힘
 
@@ -54,7 +54,7 @@
 
 **결과** `0.88`처럼 실제 신뢰도가 찍힙니다.
 
-근거: [4476c27](https://github.com/aphelion137/2025Mentorthon-AI-Demos/commit/4476c27)
+근거: [4476c27](https://github.com/aphelion137/mentorthon-demos-2025/commit/4476c27)
 
 ## 5. `.gitignore`가 있는데 `.DS_Store`가 올라감
 
@@ -66,4 +66,4 @@
 
 **결과** 무시 규칙이 동작합니다.
 
-근거: [720f497](https://github.com/aphelion137/2025Mentorthon-AI-Demos/commit/720f497)
+근거: [720f497](https://github.com/aphelion137/mentorthon-demos-2025/commit/720f497)
